@@ -32,8 +32,3 @@ Update later with `git -C ~/.claude/skills/sadeqs-claude pull`.
 | `references/multi-agent.md` | Leading many agents on one long task |
 | `references/software-delivery.md` | App work: order of work, clean-code check, dual-model security review, commit naming, deploys, incident lessons |
 | `references/agent-lessons.md` | The learning loop: reviewer findings become targeted lessons, then guards |
-| `prompts/proposal-agent-team.md` | Ready-to-paste prompt: research proposal + AI-detection check + presentation, run by a lead and 10 agents, starting with "fry me with questions" |
-
-## Ready-made prompt
-
-`prompts/proposal-agent-team.md` is a prompt to paste into Claude Code. It installs this skill, asks for your proposal files (attached or by name), asks you to turn on auto mode and connect Claude in Chrome, offers to explain agent teams, then questions you in rounds ("fry me with questions") until a brief has everything the team needs, and only then starts the work.

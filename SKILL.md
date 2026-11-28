@@ -29,7 +29,7 @@ Knowledge gathered while working with Sadeq (a medical educator doing a master's
 - **Be honest about limits.** Report the worst of repeated measurements, say what failed, and keep any AI-use disclosure statement truthful.
 - **Overnight work:** he may leave a long task ("I'll be back at 9"). Keep a working log, keep going around obstacles, never touch the originals, and finish with a short morning report: result first, files, what to check, one question.
 - **Visual work:** 60-30-10 colour rule (neutral 60, navy 30, orange 10), designs made one section at a time, few words on slides.
-- **"Fry me with questions"** means: before starting, question him in rounds of up to 5 (choices with a recommended one first, only what his files do not answer) until nothing is unknown; write the answers into a brief file every agent reads; start only after he confirms the summary. "Stop asking" means use the recommended defaults and mark them as defaults. Full example: `prompts/proposal-agent-team.md`, Step 1b.
+- **"Fry me with questions"** means: before starting, question him in rounds of up to 5 (choices with a recommended one first, only what his files do not answer) until nothing is unknown; write the answers into a brief file every agent reads; start only after he confirms the summary. "Stop asking" means use the recommended defaults and mark them as defaults.
 - **Never publish or push without being asked**; never put his email, student ID or private data in public places.
 
 ## Reports and answers (software work)
