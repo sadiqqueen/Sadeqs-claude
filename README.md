@@ -1,6 +1,6 @@
 # Sadeq's Claude
 
-A Claude Code **skill** with the working knowledge from Sadeq's projects: how he likes to work, the research-proposal workflow, Word automation on Windows, what is known about ZeroGPT AI-detection scores, and how to build a timed 5-minute HTML presentation with a speaking script.
+A Claude Code **skill** with the working knowledge from Sadeq's projects: how he likes to work and get reports, how his app changes are built, reviewed and shipped, how his agent teams learn from mistakes, the research-proposal workflow, Word automation on Windows, what is known about ZeroGPT AI-detection scores, and how to build a timed 5-minute HTML presentation with a speaking script.
 
 It contains knowledge only: no proposal text, no personal data, no project files.
 
@@ -30,3 +30,5 @@ Update later with `git -C ~/.claude/skills/sadeqs-claude pull`.
 | `references/ai-detection.md` | ZeroGPT behaviour, what passes and fails, the honest route |
 | `references/presentation.md` | Self-contained HTML deck, images, speaking script timing |
 | `references/multi-agent.md` | Leading many agents on one long task |
+| `references/software-delivery.md` | App work: order of work, clean-code check, dual-model security review, commit naming, deploys, incident lessons |
+| `references/agent-lessons.md` | The learning loop: reviewer findings become targeted lessons, then guards |

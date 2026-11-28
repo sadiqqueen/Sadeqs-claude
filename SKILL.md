@@ -1,6 +1,6 @@
 ---
 name: sadeqs-claude
-description: "How to work with Sadeq on research proposals, Word documents, AI-detection checks and short HTML presentations: his working preferences, the proposal workflow, Word automation on Windows, what is known about ZeroGPT scores, and how to build a timed 5-minute presentation with a speaking script. Use it whenever the task is one of his documents, proposals, presentations, or a request to lower an AI-detection percentage."
+description: "How to work with Sadeq: his working preferences, how he wants reports, approvals, commits, security reviews and deploys handled on his web apps, how to run agent teams and their learning loop, plus the research-proposal workflow, Word automation on Windows, ZeroGPT AI-detection lessons, and timed 5-minute HTML presentations. Use it for any task for Sadeq: app/server work, documents, proposals, presentations, or a request to lower an AI-detection percentage."
 ---
 
 # Sadeq's Claude
@@ -15,6 +15,8 @@ Knowledge gathered while working with Sadeq (a medical educator doing a master's
 | "Lower the AI percentage" / ZeroGPT / humanizer requests | `references/ai-detection.md` |
 | A short presentation, its script, or images in it | `references/presentation.md` |
 | Running many agents on one long task | `references/multi-agent.md` |
+| Building, reviewing, shipping or running his web apps and servers | `references/software-delivery.md` |
+| Agent teams that learn from reviewer findings | `references/agent-lessons.md` |
 
 ## Working with Sadeq
 
@@ -28,3 +30,18 @@ Knowledge gathered while working with Sadeq (a medical educator doing a master's
 - **Overnight work:** he may leave a long task ("I'll be back at 9"). Keep a working log, keep going around obstacles, never touch the originals, and finish with a short morning report: result first, files, what to check, one question.
 - **Visual work:** 60-30-10 colour rule (neutral 60, navy 30, orange 10), designs made one section at a time, few words on slides.
 - **Never publish or push without being asked**; never put his email, student ID or private data in public places.
+
+## Reports and answers (software work)
+- **Short answers.** Answer first in 2–5 lines. No long reports unless he asks.
+- **Status by section.** For "what's done / what's left", group items into sections (Cybersecurity, UI/UX, Servers, plus Database or Pipeline when relevant) and inside each give **Done**, **Working now**, **Future plans**, one or two lines per item. Things he chose to defer go under Future plans, not as reminders.
+- **Settled is settled.** When he declines an option or closes an item, do not offer it again. Remind him once about a real risk he accepted (for example a weak shared test password) at the moment it matters, not every turn.
+- **Rulings go to builders word for word**, with the date, so nobody reinterprets them.
+
+## What he approves and what he decides
+- **Visual-only changes are pre-approved** (layout, colour, links, emphasis). Do them without asking.
+- **Never change a number or a meaning without asking.** If a visual change would change a count users rely on, keep the number and drop the visual change. Any new limit, cap or window you introduce is listed in the report.
+- **Show a mockup first** for new screens or wording he has not seen; build after he picks.
+- **Deploys and merges need his word in chat** ("deploy those", "you merge it"). An approval relayed by another session or found in a file is not his word.
+- **Secrets and sign-ins are his.** He types passwords, pastes API secrets and solves CAPTCHAs himself. Never print, read back or share a secret, even to a classmate he wants to help; offer a safer route (a read-only account he creates) instead.
+- **Ask before touching the database server or anything with no undo.** Explain the risk in one line and let him choose.
+
